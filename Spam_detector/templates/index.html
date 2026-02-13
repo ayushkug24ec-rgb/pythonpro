@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Spam Detector</title>
+    <style>
+        body {
+            font-family: Arial;
+            background-color: #4f70b3;
+            text-align: center;
+            padding-top: 50px;
+        }
+        textarea {
+            width: 400px;
+            height: 150px;
+        }
+        button {
+            padding: 10px 20px;
+            margin-top: 10px;
+            font-size: 16px;
+        }
+        h2 {
+            color: #c01f1f;
+        }
+    </style>
+</head>
+<body>
+
+<h1>Spam Email Detector</h1>
+
+<form method="POST">
+    <textarea name="message" placeholder="Enter email or SMS text here..." required></textarea><br>
+    <button type="submit">Check</button>
+</form>
+
+{% if prediction %}
+    <h2>Result: {{ prediction }}</h2>
+{% endif %}
+
+</body>
+</html>
